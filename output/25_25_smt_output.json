@@ -1,114 +1,148 @@
 {
-    "optimal_makespan": 349,
-    "schedule_calculation_seconds": 11.786883,
-    "optimizations": [],
+    "sat": true,
+    "optimal_makespan": 413,
+    "optimal_time_horizon": 413,
+    "application_deadline": 797,
+    "deadline_satisfied": true,
+    "schedule_calculation_seconds": 15.34552,
+    "optimizations": [
+        "message-wait"
+    ],
+    "internal_optimizations": [
+        "message-wait"
+    ],
     "schedule": {
         "jobs": [
             {
                 "job_id": 0,
-                "assigned_node": 4,
+                "assigned_node": 21,
                 "start_time": 0,
-                "finish_time": 36,
-                "wcet": 36,
-                "processing_time": 36,
+                "finish_time": 42,
+                "wcet": 42,
+                "processing_time": 42,
                 "dependencies": []
             },
             {
                 "job_id": 1,
-                "assigned_node": 14,
-                "start_time": 45,
-                "finish_time": 99,
-                "wcet": 36,
-                "processing_time": 54,
+                "assigned_node": 60,
+                "start_time": 48,
+                "finish_time": 110,
+                "wcet": 41,
+                "processing_time": 62,
                 "dependencies": [
                     0
                 ]
             },
             {
                 "job_id": 2,
-                "assigned_node": 18,
-                "start_time": 40,
-                "finish_time": 94,
-                "wcet": 36,
-                "processing_time": 54,
+                "assigned_node": 54,
+                "start_time": 0,
+                "finish_time": 104,
+                "wcet": 52,
+                "processing_time": 104,
+                "dependencies": []
+            },
+            {
+                "job_id": 3,
+                "assigned_node": 8,
+                "start_time": 46,
+                "finish_time": 115,
+                "wcet": 69,
+                "processing_time": 69,
                 "dependencies": [
                     0
                 ]
             },
             {
-                "job_id": 3,
-                "assigned_node": 22,
-                "start_time": 35,
-                "finish_time": 139,
-                "wcet": 69,
-                "processing_time": 104,
-                "dependencies": []
-            },
-            {
                 "job_id": 4,
-                "assigned_node": 19,
-                "start_time": 126,
-                "finish_time": 188,
-                "wcet": 41,
-                "processing_time": 62,
+                "assigned_node": 66,
+                "start_time": 119,
+                "finish_time": 194,
+                "wcet": 50,
+                "processing_time": 75,
                 "dependencies": [
-                    2
+                    0,
+                    1,
+                    2,
+                    3
                 ]
             },
             {
                 "job_id": 5,
-                "assigned_node": 3,
-                "start_time": 35,
-                "finish_time": 96,
-                "wcet": 61,
-                "processing_time": 61,
+                "assigned_node": 9,
+                "start_time": 0,
+                "finish_time": 130,
+                "wcet": 65,
+                "processing_time": 130,
                 "dependencies": []
             },
             {
                 "job_id": 6,
-                "assigned_node": 10,
-                "start_time": 98,
-                "finish_time": 194,
-                "wcet": 48,
-                "processing_time": 96,
+                "assigned_node": 123,
+                "start_time": 206,
+                "finish_time": 260,
+                "wcet": 54,
+                "processing_time": 54,
                 "dependencies": [
-                    2
+                    4
                 ]
             },
             {
                 "job_id": 7,
-                "assigned_node": 1,
-                "start_time": 35,
-                "finish_time": 113,
-                "wcet": 52,
-                "processing_time": 78,
-                "dependencies": []
+                "assigned_node": 159,
+                "start_time": 198,
+                "finish_time": 256,
+                "wcet": 58,
+                "processing_time": 58,
+                "dependencies": [
+                    4
+                ]
             },
             {
                 "job_id": 8,
-                "assigned_node": 7,
-                "start_time": 93,
-                "finish_time": 156,
-                "wcet": 42,
-                "processing_time": 63,
-                "dependencies": []
+                "assigned_node": 158,
+                "start_time": 276,
+                "finish_time": 368,
+                "wcet": 61,
+                "processing_time": 92,
+                "dependencies": [
+                    6
+                ]
             },
             {
                 "job_id": 9,
-                "assigned_node": 11,
-                "start_time": 123,
-                "finish_time": 193,
-                "wcet": 35,
-                "processing_time": 70,
+                "assigned_node": 19,
+                "start_time": 276,
+                "finish_time": 315,
+                "wcet": 39,
+                "processing_time": 39,
                 "dependencies": [
-                    7
+                    6
                 ]
             },
             {
                 "job_id": 10,
-                "assigned_node": 2,
-                "start_time": 138,
-                "finish_time": 177,
+                "assigned_node": 57,
+                "start_time": 242,
+                "finish_time": 277,
+                "wcet": 35,
+                "processing_time": 35,
+                "dependencies": []
+            },
+            {
+                "job_id": 11,
+                "assigned_node": 59,
+                "start_time": 210,
+                "finish_time": 314,
+                "wcet": 52,
+                "processing_time": 104,
+                "dependencies": []
+            },
+            {
+                "job_id": 12,
+                "assigned_node": 125,
+                "start_time": 260,
+                "finish_time": 299,
                 "wcet": 39,
                 "processing_time": 39,
                 "dependencies": [
@@ -116,289 +150,263 @@
                 ]
             },
             {
-                "job_id": 11,
-                "assigned_node": 3,
-                "start_time": 126,
-                "finish_time": 198,
-                "wcet": 48,
-                "processing_time": 72,
-                "dependencies": [
-                    7
-                ]
-            },
-            {
-                "job_id": 12,
-                "assigned_node": 2,
-                "start_time": 187,
-                "finish_time": 309,
-                "wcet": 61,
-                "processing_time": 122,
-                "dependencies": [
-                    7
-                ]
-            },
-            {
                 "job_id": 13,
-                "assigned_node": 19,
-                "start_time": 198,
-                "finish_time": 259,
-                "wcet": 61,
-                "processing_time": 61,
+                "assigned_node": 54,
+                "start_time": 290,
+                "finish_time": 372,
+                "wcet": 41,
+                "processing_time": 82,
                 "dependencies": [
-                    4,
-                    5,
-                    6,
-                    9
+                    7
                 ]
             },
             {
                 "job_id": 14,
-                "assigned_node": 15,
-                "start_time": 273,
-                "finish_time": 309,
-                "wcet": 36,
-                "processing_time": 36,
+                "assigned_node": 114,
+                "start_time": 313,
+                "finish_time": 373,
+                "wcet": 40,
+                "processing_time": 60,
                 "dependencies": [
-                    13
+                    7
                 ]
             },
             {
                 "job_id": 15,
-                "assigned_node": 22,
-                "start_time": 263,
-                "finish_time": 304,
-                "wcet": 41,
-                "processing_time": 41,
+                "assigned_node": 20,
+                "start_time": 288,
+                "finish_time": 353,
+                "wcet": 65,
+                "processing_time": 65,
                 "dependencies": [
-                    13
+                    7,
+                    10
                 ]
             },
             {
                 "job_id": 16,
-                "assigned_node": 1,
-                "start_time": 287,
-                "finish_time": 349,
-                "wcet": 41,
-                "processing_time": 62,
-                "dependencies": [
-                    13
-                ]
-            },
-            {
-                "job_id": 17,
-                "assigned_node": 12,
-                "start_time": 266,
-                "finish_time": 316,
-                "wcet": 50,
-                "processing_time": 50,
-                "dependencies": [
-                    13
-                ]
-            },
-            {
-                "job_id": 18,
-                "assigned_node": 23,
-                "start_time": 268,
-                "finish_time": 330,
-                "wcet": 41,
-                "processing_time": 62,
-                "dependencies": [
-                    13
-                ]
-            },
-            {
-                "job_id": 19,
-                "assigned_node": 1,
-                "start_time": 212,
-                "finish_time": 274,
-                "wcet": 41,
-                "processing_time": 62,
-                "dependencies": []
-            },
-            {
-                "job_id": 20,
-                "assigned_node": 24,
-                "start_time": 112,
-                "finish_time": 174,
-                "wcet": 31,
-                "processing_time": 62,
-                "dependencies": [
-                    1,
-                    5
-                ]
-            },
-            {
-                "job_id": 21,
-                "assigned_node": 24,
-                "start_time": 308,
-                "finish_time": 349,
+                "assigned_node": 21,
+                "start_time": 372,
+                "finish_time": 413,
                 "wcet": 41,
                 "processing_time": 41,
                 "dependencies": [
                     0,
-                    1,
                     8,
                     15
                 ]
             },
             {
-                "job_id": 22,
-                "assigned_node": 21,
-                "start_time": 69,
-                "finish_time": 185,
-                "wcet": 58,
-                "processing_time": 116,
+                "job_id": 17,
+                "assigned_node": 9,
+                "start_time": 208,
+                "finish_time": 290,
+                "wcet": 41,
+                "processing_time": 82,
                 "dependencies": []
+            },
+            {
+                "job_id": 18,
+                "assigned_node": 110,
+                "start_time": 129,
+                "finish_time": 211,
+                "wcet": 41,
+                "processing_time": 82,
+                "dependencies": []
+            },
+            {
+                "job_id": 19,
+                "assigned_node": 163,
+                "start_time": 303,
+                "finish_time": 413,
+                "wcet": 55,
+                "processing_time": 110,
+                "dependencies": []
+            },
+            {
+                "job_id": 20,
+                "assigned_node": 163,
+                "start_time": 134,
+                "finish_time": 272,
+                "wcet": 69,
+                "processing_time": 138,
+                "dependencies": [
+                    5
+                ]
+            },
+            {
+                "job_id": 21,
+                "assigned_node": 60,
+                "start_time": 242,
+                "finish_time": 304,
+                "wcet": 41,
+                "processing_time": 62,
+                "dependencies": [
+                    5
+                ]
+            },
+            {
+                "job_id": 22,
+                "assigned_node": 63,
+                "start_time": 303,
+                "finish_time": 413,
+                "wcet": 55,
+                "processing_time": 110,
+                "dependencies": [
+                    12
+                ]
             },
             {
                 "job_id": 23,
                 "assigned_node": 21,
-                "start_time": 207,
-                "finish_time": 309,
-                "wcet": 68,
-                "processing_time": 102,
+                "start_time": 314,
+                "finish_time": 368,
+                "wcet": 54,
+                "processing_time": 54,
                 "dependencies": [
-                    22
+                    2,
+                    6,
+                    20
                 ]
             },
             {
                 "job_id": 24,
-                "assigned_node": 18,
-                "start_time": 267,
-                "finish_time": 317,
-                "wcet": 50,
-                "processing_time": 50,
+                "assigned_node": 183,
+                "start_time": 345,
+                "finish_time": 413,
+                "wcet": 68,
+                "processing_time": 68,
                 "dependencies": [
-                    22
+                    17
                 ]
             }
         ],
         "messages": [
             {
                 "msg_id": 0,
-                "sender_job": 5,
+                "sender_job": 7,
                 "receiver_job": 13,
-                "sender_node": 3,
-                "receiver_node": 19,
-                "inject_timeframe": 120,
-                "arrive_timeframe": 124,
-                "path_choice": 0,
+                "sender_node": 159,
+                "receiver_node": 54,
+                "inject_timeframe": 286,
+                "arrive_timeframe": 290,
+                "path_choice": 4,
                 "hop_times": [
                     {
-                        "node": 3,
-                        "timeframe": 120
+                        "node": 159,
+                        "timeframe": 286
                     },
                     {
-                        "node": 28,
-                        "timeframe": 121
+                        "node": 174,
+                        "timeframe": 287
                     },
                     {
-                        "node": 51,
-                        "timeframe": 122
+                        "node": 191,
+                        "timeframe": 288
                     },
                     {
-                        "node": 44,
-                        "timeframe": 123
+                        "node": 79,
+                        "timeframe": 289
                     },
                     {
-                        "node": 19,
-                        "timeframe": 124
+                        "node": 54,
+                        "timeframe": 290
                     }
                 ]
             },
             {
                 "msg_id": 1,
-                "sender_job": 1,
-                "receiver_job": 20,
-                "sender_node": 14,
-                "receiver_node": 24,
-                "inject_timeframe": 102,
-                "arrive_timeframe": 108,
+                "sender_job": 12,
+                "receiver_job": 22,
+                "sender_node": 125,
+                "receiver_node": 63,
+                "inject_timeframe": 299,
+                "arrive_timeframe": 303,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 14,
-                        "timeframe": 102
+                        "node": 125,
+                        "timeframe": 299
                     },
                     {
-                        "node": 39,
-                        "timeframe": 103
+                        "node": 150,
+                        "timeframe": 300
                     },
                     {
-                        "node": 44,
-                        "timeframe": 104
+                        "node": 195,
+                        "timeframe": 301
                     },
                     {
-                        "node": 49,
-                        "timeframe": 107
+                        "node": 88,
+                        "timeframe": 302
                     },
                     {
-                        "node": 24,
-                        "timeframe": 108
+                        "node": 63,
+                        "timeframe": 303
                     }
                 ]
             },
             {
                 "msg_id": 2,
-                "sender_job": 7,
-                "receiver_job": 9,
-                "sender_node": 1,
-                "receiver_node": 11,
-                "inject_timeframe": 119,
-                "arrive_timeframe": 123,
-                "path_choice": 0,
+                "sender_job": 6,
+                "receiver_job": 8,
+                "sender_node": 123,
+                "receiver_node": 158,
+                "inject_timeframe": 264,
+                "arrive_timeframe": 268,
+                "path_choice": 1,
                 "hop_times": [
                     {
-                        "node": 1,
-                        "timeframe": 119
+                        "node": 123,
+                        "timeframe": 264
                     },
                     {
-                        "node": 26,
-                        "timeframe": 120
+                        "node": 148,
+                        "timeframe": 265
                     },
                     {
-                        "node": 31,
-                        "timeframe": 121
+                        "node": 192,
+                        "timeframe": 266
                     },
                     {
-                        "node": 36,
-                        "timeframe": 122
+                        "node": 173,
+                        "timeframe": 267
                     },
                     {
-                        "node": 11,
-                        "timeframe": 123
+                        "node": 158,
+                        "timeframe": 268
                     }
                 ]
             },
             {
                 "msg_id": 3,
-                "sender_job": 6,
-                "receiver_job": 13,
-                "sender_node": 10,
-                "receiver_node": 19,
-                "inject_timeframe": 194,
-                "arrive_timeframe": 198,
+                "sender_job": 20,
+                "receiver_job": 23,
+                "sender_node": 163,
+                "receiver_node": 21,
+                "inject_timeframe": 272,
+                "arrive_timeframe": 276,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 10,
-                        "timeframe": 194
+                        "node": 163,
+                        "timeframe": 272
                     },
                     {
-                        "node": 35,
-                        "timeframe": 195
+                        "node": 178,
+                        "timeframe": 273
                     },
                     {
-                        "node": 51,
-                        "timeframe": 196
+                        "node": 190,
+                        "timeframe": 274
                     },
                     {
-                        "node": 44,
-                        "timeframe": 197
+                        "node": 46,
+                        "timeframe": 275
                     },
                     {
-                        "node": 19,
-                        "timeframe": 198
+                        "node": 21,
+                        "timeframe": 276
                     }
                 ]
             },
@@ -406,627 +414,663 @@
                 "msg_id": 4,
                 "sender_job": 2,
                 "receiver_job": 4,
-                "sender_node": 18,
-                "receiver_node": 19,
-                "inject_timeframe": 95,
-                "arrive_timeframe": 126,
-                "path_choice": 0,
+                "sender_node": 54,
+                "receiver_node": 66,
+                "inject_timeframe": 113,
+                "arrive_timeframe": 117,
+                "path_choice": 1,
                 "hop_times": [
                     {
-                        "node": 18,
-                        "timeframe": 95
+                        "node": 54,
+                        "timeframe": 113
                     },
                     {
-                        "node": 43,
-                        "timeframe": 96
+                        "node": 79,
+                        "timeframe": 114
                     },
                     {
-                        "node": 44,
-                        "timeframe": 99
+                        "node": 191,
+                        "timeframe": 115
                     },
                     {
-                        "node": 19,
-                        "timeframe": 126
+                        "node": 91,
+                        "timeframe": 116
+                    },
+                    {
+                        "node": 66,
+                        "timeframe": 117
                     }
                 ]
             },
             {
                 "msg_id": 5,
-                "sender_job": 5,
-                "receiver_job": 20,
-                "sender_node": 3,
-                "receiver_node": 24,
-                "inject_timeframe": 108,
-                "arrive_timeframe": 112,
+                "sender_job": 10,
+                "receiver_job": 15,
+                "sender_node": 57,
+                "receiver_node": 20,
+                "inject_timeframe": 277,
+                "arrive_timeframe": 281,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 3,
-                        "timeframe": 108
+                        "node": 57,
+                        "timeframe": 277
                     },
                     {
-                        "node": 28,
-                        "timeframe": 109
+                        "node": 82,
+                        "timeframe": 278
                     },
                     {
-                        "node": 51,
-                        "timeframe": 110
+                        "node": 194,
+                        "timeframe": 279
                     },
                     {
-                        "node": 49,
-                        "timeframe": 111
+                        "node": 45,
+                        "timeframe": 280
                     },
                     {
-                        "node": 24,
-                        "timeframe": 112
+                        "node": 20,
+                        "timeframe": 281
                     }
                 ]
             },
             {
                 "msg_id": 6,
-                "sender_job": 0,
-                "receiver_job": 21,
-                "sender_node": 4,
-                "receiver_node": 24,
-                "inject_timeframe": 37,
-                "arrive_timeframe": 307,
+                "sender_job": 6,
+                "receiver_job": 9,
+                "sender_node": 123,
+                "receiver_node": 19,
+                "inject_timeframe": 270,
+                "arrive_timeframe": 274,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 4,
-                        "timeframe": 37
+                        "node": 123,
+                        "timeframe": 270
                     },
                     {
-                        "node": 29,
-                        "timeframe": 38
+                        "node": 148,
+                        "timeframe": 271
                     },
                     {
-                        "node": 51,
-                        "timeframe": 39
+                        "node": 193,
+                        "timeframe": 272
                     },
                     {
-                        "node": 49,
-                        "timeframe": 306
+                        "node": 44,
+                        "timeframe": 273
                     },
                     {
-                        "node": 24,
-                        "timeframe": 307
+                        "node": 19,
+                        "timeframe": 274
                     }
                 ]
             },
             {
                 "msg_id": 7,
-                "sender_job": 7,
-                "receiver_job": 10,
-                "sender_node": 1,
-                "receiver_node": 2,
-                "inject_timeframe": 113,
-                "arrive_timeframe": 116,
+                "sender_job": 1,
+                "receiver_job": 4,
+                "sender_node": 60,
+                "receiver_node": 66,
+                "inject_timeframe": 110,
+                "arrive_timeframe": 114,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 1,
+                        "node": 60,
+                        "timeframe": 110
+                    },
+                    {
+                        "node": 85,
+                        "timeframe": 111
+                    },
+                    {
+                        "node": 191,
+                        "timeframe": 112
+                    },
+                    {
+                        "node": 91,
                         "timeframe": 113
                     },
                     {
-                        "node": 26,
+                        "node": 66,
                         "timeframe": 114
-                    },
-                    {
-                        "node": 27,
-                        "timeframe": 115
-                    },
-                    {
-                        "node": 2,
-                        "timeframe": 116
                     }
                 ]
             },
             {
                 "msg_id": 8,
-                "sender_job": 9,
-                "receiver_job": 13,
-                "sender_node": 11,
-                "receiver_node": 19,
-                "inject_timeframe": 193,
-                "arrive_timeframe": 197,
-                "path_choice": 0,
+                "sender_job": 2,
+                "receiver_job": 23,
+                "sender_node": 54,
+                "receiver_node": 21,
+                "inject_timeframe": 288,
+                "arrive_timeframe": 292,
+                "path_choice": 2,
                 "hop_times": [
                     {
-                        "node": 11,
-                        "timeframe": 193
+                        "node": 54,
+                        "timeframe": 288
                     },
                     {
-                        "node": 36,
-                        "timeframe": 194
+                        "node": 79,
+                        "timeframe": 289
                     },
                     {
-                        "node": 51,
-                        "timeframe": 195
+                        "node": 194,
+                        "timeframe": 290
                     },
                     {
-                        "node": 44,
-                        "timeframe": 196
+                        "node": 46,
+                        "timeframe": 291
                     },
                     {
-                        "node": 19,
-                        "timeframe": 197
+                        "node": 21,
+                        "timeframe": 292
                     }
                 ]
             },
             {
                 "msg_id": 9,
-                "sender_job": 22,
-                "receiver_job": 24,
-                "sender_node": 21,
-                "receiver_node": 18,
-                "inject_timeframe": 185,
-                "arrive_timeframe": 267,
-                "path_choice": 2,
+                "sender_job": 15,
+                "receiver_job": 16,
+                "sender_node": 20,
+                "receiver_node": 21,
+                "inject_timeframe": 353,
+                "arrive_timeframe": 357,
+                "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 21,
-                        "timeframe": 185
+                        "node": 20,
+                        "timeframe": 353
+                    },
+                    {
+                        "node": 45,
+                        "timeframe": 354
+                    },
+                    {
+                        "node": 190,
+                        "timeframe": 355
                     },
                     {
                         "node": 46,
-                        "timeframe": 186
+                        "timeframe": 356
                     },
                     {
-                        "node": 51,
-                        "timeframe": 187
-                    },
-                    {
-                        "node": 43,
-                        "timeframe": 188
-                    },
-                    {
-                        "node": 18,
-                        "timeframe": 267
+                        "node": 21,
+                        "timeframe": 357
                     }
                 ]
             },
             {
                 "msg_id": 10,
-                "sender_job": 1,
-                "receiver_job": 21,
-                "sender_node": 14,
-                "receiver_node": 24,
-                "inject_timeframe": 99,
-                "arrive_timeframe": 194,
-                "path_choice": 0,
+                "sender_job": 0,
+                "receiver_job": 4,
+                "sender_node": 21,
+                "receiver_node": 66,
+                "inject_timeframe": 43,
+                "arrive_timeframe": 47,
+                "path_choice": 1,
                 "hop_times": [
                     {
-                        "node": 14,
-                        "timeframe": 99
+                        "node": 21,
+                        "timeframe": 43
                     },
                     {
-                        "node": 39,
-                        "timeframe": 100
+                        "node": 46,
+                        "timeframe": 44
                     },
                     {
-                        "node": 44,
-                        "timeframe": 105
+                        "node": 194,
+                        "timeframe": 45
                     },
                     {
-                        "node": 49,
-                        "timeframe": 106
+                        "node": 91,
+                        "timeframe": 46
                     },
                     {
-                        "node": 24,
-                        "timeframe": 194
+                        "node": 66,
+                        "timeframe": 47
                     }
                 ]
             },
             {
                 "msg_id": 11,
-                "sender_job": 0,
-                "receiver_job": 2,
-                "sender_node": 4,
-                "receiver_node": 18,
-                "inject_timeframe": 36,
-                "arrive_timeframe": 40,
-                "path_choice": 0,
+                "sender_job": 7,
+                "receiver_job": 14,
+                "sender_node": 159,
+                "receiver_node": 114,
+                "inject_timeframe": 309,
+                "arrive_timeframe": 313,
+                "path_choice": 6,
                 "hop_times": [
                     {
-                        "node": 4,
-                        "timeframe": 36
+                        "node": 159,
+                        "timeframe": 309
                     },
                     {
-                        "node": 29,
-                        "timeframe": 37
+                        "node": 174,
+                        "timeframe": 310
                     },
                     {
-                        "node": 51,
-                        "timeframe": 38
+                        "node": 193,
+                        "timeframe": 311
                     },
                     {
-                        "node": 43,
-                        "timeframe": 39
+                        "node": 139,
+                        "timeframe": 312
                     },
                     {
-                        "node": 18,
-                        "timeframe": 40
+                        "node": 114,
+                        "timeframe": 313
                     }
                 ]
             },
             {
                 "msg_id": 12,
-                "sender_job": 2,
-                "receiver_job": 6,
-                "sender_node": 18,
-                "receiver_node": 10,
-                "inject_timeframe": 94,
-                "arrive_timeframe": 98,
-                "path_choice": 0,
+                "sender_job": 5,
+                "receiver_job": 20,
+                "sender_node": 9,
+                "receiver_node": 163,
+                "inject_timeframe": 130,
+                "arrive_timeframe": 134,
+                "path_choice": 1,
                 "hop_times": [
                     {
-                        "node": 18,
-                        "timeframe": 94
+                        "node": 9,
+                        "timeframe": 130
                     },
                     {
-                        "node": 43,
-                        "timeframe": 95
+                        "node": 34,
+                        "timeframe": 131
                     },
                     {
-                        "node": 51,
-                        "timeframe": 96
+                        "node": 190,
+                        "timeframe": 132
                     },
                     {
-                        "node": 35,
-                        "timeframe": 97
+                        "node": 178,
+                        "timeframe": 133
                     },
                     {
-                        "node": 10,
-                        "timeframe": 98
+                        "node": 163,
+                        "timeframe": 134
                     }
                 ]
             },
             {
                 "msg_id": 13,
-                "sender_job": 8,
-                "receiver_job": 21,
-                "sender_node": 7,
-                "receiver_node": 24,
-                "inject_timeframe": 156,
-                "arrive_timeframe": 304,
+                "sender_job": 17,
+                "receiver_job": 24,
+                "sender_node": 9,
+                "receiver_node": 183,
+                "inject_timeframe": 290,
+                "arrive_timeframe": 296,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 7,
-                        "timeframe": 156
+                        "node": 9,
+                        "timeframe": 290
                     },
                     {
-                        "node": 32,
-                        "timeframe": 157
+                        "node": 34,
+                        "timeframe": 291
                     },
                     {
-                        "node": 51,
-                        "timeframe": 202
+                        "node": 190,
+                        "timeframe": 292
                     },
                     {
-                        "node": 49,
-                        "timeframe": 303
+                        "node": 166,
+                        "timeframe": 293
                     },
                     {
-                        "node": 24,
-                        "timeframe": 304
+                        "node": 189,
+                        "timeframe": 294
+                    },
+                    {
+                        "node": 187,
+                        "timeframe": 295
+                    },
+                    {
+                        "node": 183,
+                        "timeframe": 296
                     }
                 ]
             },
             {
                 "msg_id": 14,
-                "sender_job": 7,
-                "receiver_job": 12,
-                "sender_node": 1,
-                "receiver_node": 2,
-                "inject_timeframe": 115,
-                "arrive_timeframe": 118,
-                "path_choice": 0,
+                "sender_job": 0,
+                "receiver_job": 1,
+                "sender_node": 21,
+                "receiver_node": 60,
+                "inject_timeframe": 44,
+                "arrive_timeframe": 48,
+                "path_choice": 2,
                 "hop_times": [
                     {
-                        "node": 1,
-                        "timeframe": 115
+                        "node": 21,
+                        "timeframe": 44
                     },
                     {
-                        "node": 26,
-                        "timeframe": 116
+                        "node": 46,
+                        "timeframe": 45
                     },
                     {
-                        "node": 27,
-                        "timeframe": 117
+                        "node": 194,
+                        "timeframe": 46
                     },
                     {
-                        "node": 2,
-                        "timeframe": 118
+                        "node": 85,
+                        "timeframe": 47
+                    },
+                    {
+                        "node": 60,
+                        "timeframe": 48
                     }
                 ]
             },
             {
                 "msg_id": 15,
-                "sender_job": 13,
-                "receiver_job": 14,
-                "sender_node": 19,
-                "receiver_node": 15,
-                "inject_timeframe": 262,
-                "arrive_timeframe": 266,
+                "sender_job": 6,
+                "receiver_job": 23,
+                "sender_node": 123,
+                "receiver_node": 21,
+                "inject_timeframe": 273,
+                "arrive_timeframe": 277,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 19,
-                        "timeframe": 262
+                        "node": 123,
+                        "timeframe": 273
                     },
                     {
-                        "node": 44,
-                        "timeframe": 263
+                        "node": 148,
+                        "timeframe": 274
                     },
                     {
-                        "node": 39,
-                        "timeframe": 264
+                        "node": 193,
+                        "timeframe": 275
                     },
                     {
-                        "node": 40,
-                        "timeframe": 265
+                        "node": 46,
+                        "timeframe": 276
                     },
                     {
-                        "node": 15,
-                        "timeframe": 266
+                        "node": 21,
+                        "timeframe": 277
                     }
                 ]
             },
             {
                 "msg_id": 16,
-                "sender_job": 0,
-                "receiver_job": 1,
-                "sender_node": 4,
-                "receiver_node": 14,
-                "inject_timeframe": 41,
-                "arrive_timeframe": 45,
-                "path_choice": 0,
-                "hop_times": [
-                    {
-                        "node": 4,
-                        "timeframe": 41
-                    },
-                    {
-                        "node": 29,
-                        "timeframe": 42
-                    },
-                    {
-                        "node": 34,
-                        "timeframe": 43
-                    },
-                    {
-                        "node": 39,
-                        "timeframe": 44
-                    },
-                    {
-                        "node": 14,
-                        "timeframe": 45
-                    }
-                ]
-            },
-            {
-                "msg_id": 17,
-                "sender_job": 13,
-                "receiver_job": 17,
-                "sender_node": 19,
-                "receiver_node": 12,
-                "inject_timeframe": 260,
-                "arrive_timeframe": 266,
-                "path_choice": 0,
-                "hop_times": [
-                    {
-                        "node": 19,
-                        "timeframe": 260
-                    },
-                    {
-                        "node": 44,
-                        "timeframe": 261
-                    },
-                    {
-                        "node": 51,
-                        "timeframe": 264
-                    },
-                    {
-                        "node": 37,
-                        "timeframe": 265
-                    },
-                    {
-                        "node": 12,
-                        "timeframe": 266
-                    }
-                ]
-            },
-            {
-                "msg_id": 18,
-                "sender_job": 13,
-                "receiver_job": 18,
-                "sender_node": 19,
-                "receiver_node": 23,
-                "inject_timeframe": 263,
-                "arrive_timeframe": 268,
-                "path_choice": 0,
-                "hop_times": [
-                    {
-                        "node": 19,
-                        "timeframe": 263
-                    },
-                    {
-                        "node": 44,
-                        "timeframe": 264
-                    },
-                    {
-                        "node": 49,
-                        "timeframe": 266
-                    },
-                    {
-                        "node": 48,
-                        "timeframe": 267
-                    },
-                    {
-                        "node": 23,
-                        "timeframe": 268
-                    }
-                ]
-            },
-            {
-                "msg_id": 19,
                 "sender_job": 4,
-                "receiver_job": 13,
-                "sender_node": 19,
-                "receiver_node": 19,
-                "inject_timeframe": 198,
+                "receiver_job": 7,
+                "sender_node": 66,
+                "receiver_node": 159,
+                "inject_timeframe": 194,
                 "arrive_timeframe": 198,
-                "path_choice": 0,
+                "path_choice": 2,
                 "hop_times": [
                     {
-                        "node": 19,
+                        "node": 66,
+                        "timeframe": 194
+                    },
+                    {
+                        "node": 91,
+                        "timeframe": 195
+                    },
+                    {
+                        "node": 191,
+                        "timeframe": 196
+                    },
+                    {
+                        "node": 174,
+                        "timeframe": 197
+                    },
+                    {
+                        "node": 159,
                         "timeframe": 198
                     }
                 ]
             },
             {
-                "msg_id": 20,
-                "sender_job": 13,
-                "receiver_job": 16,
-                "sender_node": 19,
-                "receiver_node": 1,
-                "inject_timeframe": 261,
-                "arrive_timeframe": 287,
-                "path_choice": 0,
+                "msg_id": 17,
+                "sender_job": 7,
+                "receiver_job": 12,
+                "sender_node": 159,
+                "receiver_node": 125,
+                "inject_timeframe": 256,
+                "arrive_timeframe": 260,
+                "path_choice": 6,
                 "hop_times": [
                     {
-                        "node": 19,
-                        "timeframe": 261
+                        "node": 159,
+                        "timeframe": 256
                     },
                     {
-                        "node": 44,
-                        "timeframe": 262
+                        "node": 174,
+                        "timeframe": 257
                     },
                     {
-                        "node": 51,
-                        "timeframe": 263
+                        "node": 193,
+                        "timeframe": 258
                     },
                     {
-                        "node": 26,
-                        "timeframe": 264
+                        "node": 150,
+                        "timeframe": 259
                     },
                     {
-                        "node": 1,
-                        "timeframe": 287
+                        "node": 125,
+                        "timeframe": 260
+                    }
+                ]
+            },
+            {
+                "msg_id": 18,
+                "sender_job": 0,
+                "receiver_job": 16,
+                "sender_node": 21,
+                "receiver_node": 21,
+                "inject_timeframe": 278,
+                "arrive_timeframe": 278,
+                "path_choice": 3,
+                "hop_times": [
+                    {
+                        "node": 21,
+                        "timeframe": 278
+                    }
+                ]
+            },
+            {
+                "msg_id": 19,
+                "sender_job": 0,
+                "receiver_job": 3,
+                "sender_node": 21,
+                "receiver_node": 8,
+                "inject_timeframe": 42,
+                "arrive_timeframe": 46,
+                "path_choice": 2,
+                "hop_times": [
+                    {
+                        "node": 21,
+                        "timeframe": 42
+                    },
+                    {
+                        "node": 46,
+                        "timeframe": 43
+                    },
+                    {
+                        "node": 190,
+                        "timeframe": 44
+                    },
+                    {
+                        "node": 33,
+                        "timeframe": 45
+                    },
+                    {
+                        "node": 8,
+                        "timeframe": 46
+                    }
+                ]
+            },
+            {
+                "msg_id": 20,
+                "sender_job": 5,
+                "receiver_job": 21,
+                "sender_node": 9,
+                "receiver_node": 60,
+                "inject_timeframe": 238,
+                "arrive_timeframe": 242,
+                "path_choice": 3,
+                "hop_times": [
+                    {
+                        "node": 9,
+                        "timeframe": 238
+                    },
+                    {
+                        "node": 34,
+                        "timeframe": 239
+                    },
+                    {
+                        "node": 194,
+                        "timeframe": 240
+                    },
+                    {
+                        "node": 85,
+                        "timeframe": 241
+                    },
+                    {
+                        "node": 60,
+                        "timeframe": 242
                     }
                 ]
             },
             {
                 "msg_id": 21,
-                "sender_job": 7,
-                "receiver_job": 11,
-                "sender_node": 1,
-                "receiver_node": 3,
-                "inject_timeframe": 114,
-                "arrive_timeframe": 120,
+                "sender_job": 4,
+                "receiver_job": 6,
+                "sender_node": 66,
+                "receiver_node": 123,
+                "inject_timeframe": 202,
+                "arrive_timeframe": 206,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 1,
-                        "timeframe": 114
+                        "node": 66,
+                        "timeframe": 202
                     },
                     {
-                        "node": 26,
-                        "timeframe": 115
+                        "node": 91,
+                        "timeframe": 203
                     },
                     {
-                        "node": 27,
-                        "timeframe": 118
+                        "node": 195,
+                        "timeframe": 204
                     },
                     {
-                        "node": 28,
-                        "timeframe": 119
+                        "node": 148,
+                        "timeframe": 205
                     },
                     {
-                        "node": 3,
-                        "timeframe": 120
+                        "node": 123,
+                        "timeframe": 206
                     }
                 ]
             },
             {
                 "msg_id": 22,
-                "sender_job": 15,
-                "receiver_job": 21,
-                "sender_node": 22,
-                "receiver_node": 24,
-                "inject_timeframe": 304,
-                "arrive_timeframe": 308,
+                "sender_job": 3,
+                "receiver_job": 4,
+                "sender_node": 8,
+                "receiver_node": 66,
+                "inject_timeframe": 115,
+                "arrive_timeframe": 119,
                 "path_choice": 0,
                 "hop_times": [
                     {
-                        "node": 22,
-                        "timeframe": 304
+                        "node": 8,
+                        "timeframe": 115
                     },
                     {
-                        "node": 47,
-                        "timeframe": 305
+                        "node": 33,
+                        "timeframe": 116
                     },
                     {
-                        "node": 48,
-                        "timeframe": 306
+                        "node": 194,
+                        "timeframe": 117
                     },
                     {
-                        "node": 49,
-                        "timeframe": 307
+                        "node": 91,
+                        "timeframe": 118
                     },
                     {
-                        "node": 24,
-                        "timeframe": 308
+                        "node": 66,
+                        "timeframe": 119
                     }
                 ]
             },
             {
                 "msg_id": 23,
-                "sender_job": 13,
-                "receiver_job": 15,
-                "sender_node": 19,
-                "receiver_node": 22,
-                "inject_timeframe": 259,
-                "arrive_timeframe": 263,
-                "path_choice": 0,
+                "sender_job": 8,
+                "receiver_job": 16,
+                "sender_node": 158,
+                "receiver_node": 21,
+                "inject_timeframe": 368,
+                "arrive_timeframe": 372,
+                "path_choice": 3,
                 "hop_times": [
                     {
-                        "node": 19,
-                        "timeframe": 259
+                        "node": 158,
+                        "timeframe": 368
                     },
                     {
-                        "node": 44,
-                        "timeframe": 260
+                        "node": 173,
+                        "timeframe": 369
                     },
                     {
-                        "node": 51,
-                        "timeframe": 261
+                        "node": 190,
+                        "timeframe": 370
                     },
                     {
-                        "node": 47,
-                        "timeframe": 262
+                        "node": 46,
+                        "timeframe": 371
                     },
                     {
-                        "node": 22,
-                        "timeframe": 263
+                        "node": 21,
+                        "timeframe": 372
                     }
                 ]
             },
             {
                 "msg_id": 24,
-                "sender_job": 22,
-                "receiver_job": 23,
-                "sender_node": 21,
-                "receiver_node": 21,
-                "inject_timeframe": 188,
-                "arrive_timeframe": 188,
-                "path_choice": 1,
+                "sender_job": 7,
+                "receiver_job": 15,
+                "sender_node": 159,
+                "receiver_node": 20,
+                "inject_timeframe": 284,
+                "arrive_timeframe": 288,
+                "path_choice": 2,
                 "hop_times": [
                     {
-                        "node": 21,
-                        "timeframe": 188
+                        "node": 159,
+                        "timeframe": 284
+                    },
+                    {
+                        "node": 174,
+                        "timeframe": 285
+                    },
+                    {
+                        "node": 190,
+                        "timeframe": 286
+                    },
+                    {
+                        "node": 45,
+                        "timeframe": 287
+                    },
+                    {
+                        "node": 20,
+                        "timeframe": 288
                     }
                 ]
             }
