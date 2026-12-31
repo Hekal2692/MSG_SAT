@@ -7,3 +7,5 @@ The iteration sizes are 10, 20, 10, and 5 cases for task ranges 50–80, 82–12
 Generation uses `util/inputFileGenerator.py` functions and `util/simple6.tgff` graph 2. The generator records the uniform WCET offset used to keep `l_min` strictly increasing in `manifest.json`.
 
 After completion, run `python3 evaluation2/logs/plot_results.py` to create `results.csv` and comparison graphs. Binary-search logs retain per-iteration SMT counts and timing.
+
+To generate the full performance report, run `python3 evaluation2/logs/generate_performance_report.py`. It writes `Scheduler_Performance_Analysis_Evaluation2.pdf` and `evaluation2_results.csv`, including combined and per-iteration charts, model-complexity graphs, detailed tables, and statuses from the latest pending-run logs and Slurm accounting when available.
